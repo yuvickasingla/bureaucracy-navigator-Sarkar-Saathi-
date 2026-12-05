@@ -1,0 +1,1224 @@
+{
+  "certificates": [
+    {
+      "name": "Caste Certificate",
+      "category": "Revenue / Identity",
+      "aliases": ["caste", "obc certificate", "sc certificate", "st certificate", "jati praman patra", "community certificate"],
+      "states": {
+        "Punjab": {
+          "official_url": "https://edistrict.punjabgovt.gov.in",
+          "seva_kendra_url": "https://sewakendar.punjab.gov.in",
+          "steps": [
+            "Register on the Punjab eSewa portal at edistrict.punjabgovt.gov.in (use your mobile number for OTP verification)",
+            "Log in and navigate to Revenue Department → Caste Certificate",
+            "Select your category: SC, ST, or OBC",
+            "Fill in personal details — name, father's name, date of birth, address",
+            "Upload all required documents (scanned, clear copies)",
+            "Submit the application and note the DSN (Document Serial Number) reference",
+            "Patwari conducts local residence and caste verification (may visit your home)",
+            "Tehsildar reviews and approves — takes up to 7 working days post-verification",
+            "Download the digitally signed certificate from the portal once status shows 'Approved'"
+          ],
+          "documents": [
+            "Aadhaar Card (mandatory)",
+            "Ration Card or Voter ID (residence proof)",
+            "Father's caste certificate (strongest proof — photocopy + original for verification)",
+            "Passport-size photograph (white background mandatory; coloured background causes rejection)",
+            "Self-declaration affidavit if father's certificate is unavailable"
+          ],
+          "timeline": "15–30 working days",
+          "fee": "Free of cost (no government fee; Suwidha/GSC centre may charge a nominal service fee of ₹20–50)",
+          "tips": [
+            "White background in photo is mandatory — coloured background is a common rejection reason",
+            "Keep father's caste certificate ready; it is the most frequently asked proof",
+            "Avoid applying in March (financial year rush causes delays)",
+            "Apply Tuesday–Thursday for faster counter service at GSC centres",
+            "Certificate is valid for lifetime unless the category changes"
+          ]
+        },
+        "Uttar Pradesh": {
+          "official_url": "https://edistrict.up.gov.in",
+          "seva_kendra_url": "https://jansuvidha.up.gov.in",
+          "steps": [
+            "Register at edistrict.up.gov.in using your mobile number",
+            "Log in → Services → Revenue Department → Jati Praman Patra",
+            "Fill personal and family details; select SC, ST, or OBC category",
+            "Upload scanned documents",
+            "Pay application fee online (₹10–30 via UPI/Net Banking)",
+            "Note application number for status tracking",
+            "Lekhpal verifies caste at tehsil level within 15 days",
+            "SDM (Sub-Divisional Magistrate) issues the certificate",
+            "Download from portal or collect from nearest CSC centre"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card (address proof)",
+            "Father's caste certificate from UP (Photocopy + original for submission)",
+            "Self-declaration affidavit on ₹10 stamp paper",
+            "Passport-size photograph"
+          ],
+          "timeline": "20–30 working days",
+          "fee": "₹10–₹30 (government fee paid online); CSC centres charge ₹20–₹50 service fee",
+          "tips": [
+            "Keep your Aadhaar-linked mobile number active — OTP is sent for every step",
+            "Affidavit must be on ₹10 stamp paper (notarised)",
+            "CSC centre agents can assist but charge extra service fees",
+            "Track status online at any time using the application reference number"
+          ]
+        },
+        "Maharashtra": {
+          "official_url": "https://aaplesarkar.mahaonline.gov.in",
+          "seva_kendra_url": "https://aaplesarkar.mahaonline.gov.in",
+          "steps": [
+            "Visit aaplesarkar.mahaonline.gov.in and register with mobile number + Aadhaar",
+            "Log in → Revenue Department → Caste Certificate",
+            "Fill the online application form completely",
+            "Upload all required documents",
+            "Pay fee online (₹35)",
+            "Application sent to Tahsildar for field verification",
+            "Sub-Divisional Officer (SDO) gives final approval",
+            "Download digitally signed certificate from the portal"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "School Leaving Certificate (mandatory in Maharashtra)",
+            "Grandfather's or father's caste certificate (grandfather's is strongest)",
+            "Ration Card",
+            "Affidavit on ₹100 stamp paper (notarised)"
+          ],
+          "timeline": "30–45 working days",
+          "fee": "₹35 (government fee paid online at aaplesarkar)",
+          "tips": [
+            "School Leaving Certificate is mandatory — do not skip this document",
+            "Grandfather's caste certificate is the strongest proof in Maharashtra",
+            "Digitally signed certificate is valid everywhere including courts",
+            "For reserved-category job/education, a separate Caste Validity Certificate may be required from the Scrutiny Committee — this is different from the caste certificate"
+          ]
+        },
+        "Tamil Nadu": {
+          "official_url": "https://tnedistrict.tn.gov.in",
+          "seva_kendra_url": "https://tnedistrict.tn.gov.in",
+          "steps": [
+            "Visit tnedistrict.tn.gov.in and register with Aadhaar number",
+            "Select Community Certificate under Revenue Department",
+            "Fill application with nativity, community, and family details",
+            "Upload all supporting documents",
+            "Submit application online",
+            "Village Administrative Officer (VAO) conducts local verification",
+            "Tahsildar issues the certificate",
+            "Download from portal or collect from nearest e-Sevai centre"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Parent's community certificate",
+            "School Transfer Certificate",
+            "Nativity proof (birth certificate or long-residence proof)"
+          ],
+          "timeline": "7–15 working days (one of the fastest in India)",
+          "fee": "₹20 (government fee)",
+          "tips": [
+            "Tamil Nadu calls this a 'Community Certificate' — not 'Caste Certificate'",
+            "e-Sevai centres are available at every taluk office for in-person help",
+            "Once issued, the certificate is valid for lifetime",
+            "Online tracking is available at any time using the application number"
+          ]
+        },
+        "Karnataka": {
+          "official_url": "https://nadakacheri.karnataka.gov.in",
+          "seva_kendra_url": "https://nadakacheri.karnataka.gov.in",
+          "steps": [
+            "Visit nadakacheri.karnataka.gov.in and register/log in",
+            "Select Caste Certificate (can be applied with Income Certificate together)",
+            "Fill personal details and caste category",
+            "Upload documents and submit",
+            "Revenue Inspector verifies the application",
+            "Tahsildar approves and issues the certificate",
+            "Download from the Nadakacheri portal"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Parent's caste certificate",
+            "School records showing caste entry",
+            "Residence proof"
+          ],
+          "timeline": "15–21 working days",
+          "fee": "₹15 (government fee via Nadakacheri)",
+          "tips": [
+            "Nadakacheri is Karnataka's single-window system — use it for all revenue certificates",
+            "Mobile OTP verification is mandatory at every step",
+            "Caste + Income Certificate can be applied together to save time",
+            "Can also apply in person at the nearest Nadakacheri office"
+          ]
+        },
+        "Rajasthan": {
+          "official_url": "https://emitra.rajasthan.gov.in",
+          "seva_kendra_url": "https://emitra.rajasthan.gov.in",
+          "steps": [
+            "Visit emitra.rajasthan.gov.in or go to nearest eMitra kiosk",
+            "Select 'Jati Praman Patra' service",
+            "Fill personal details and caste category",
+            "Upload supporting documents",
+            "Pay fee at eMitra kiosk or online",
+            "Patwari verifies at village level",
+            "Tehsildar issues the certificate"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Father's caste certificate (photocopy + original)",
+            "Affidavit (if father's certificate unavailable)",
+            "Passport-size photo"
+          ],
+          "timeline": "15–25 working days",
+          "fee": "₹30–₹50 (eMitra service fee included)",
+          "tips": [
+            "eMitra kiosks are present in every village — operator can help fill the form",
+            "Track application status via SMS on registered mobile",
+            "Take printout of acknowledgement slip from eMitra for reference"
+          ]
+        },
+        "Gujarat": {
+          "official_url": "https://digitalgujarat.gov.in",
+          "seva_kendra_url": "https://digitalgujarat.gov.in",
+          "steps": [
+            "Visit digitalgujarat.gov.in and register with Aadhaar + mobile",
+            "Search for 'Caste Certificate' service",
+            "Fill application form with personal and caste details",
+            "Upload required documents",
+            "Submit and pay fee online",
+            "Mamlatdar office verifies the application",
+            "Digitally signed certificate issued"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "School Leaving Certificate",
+            "Parent's caste certificate",
+            "Passport-size photo"
+          ],
+          "timeline": "15–21 working days",
+          "fee": "₹20 (government fee online)",
+          "tips": [
+            "Gujarat has one of the fastest digital certificate systems in India",
+            "Certificate is DigiLocker-integrated — can be shared digitally",
+            "SMS alerts are sent at each stage of processing"
+          ]
+        },
+        "Delhi": {
+          "official_url": "https://edistrict.delhigovt.nic.in",
+          "seva_kendra_url": "https://edistrict.delhigovt.nic.in",
+          "steps": [
+            "Visit edistrict.delhigovt.nic.in and register with Aadhaar",
+            "Log in → Revenue Department → SC/ST/OBC Certificate",
+            "Fill the application form with personal and caste details",
+            "Upload required documents",
+            "Submit and note the application number",
+            "SDO/Tehsildar office verifies with possible home enquiry",
+            "Certificate issued within the committed timeline",
+            "Download from portal or collect from district office"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Voter ID or Ration Card (residence proof in Delhi)",
+            "Father's caste certificate from Delhi/home state SDO",
+            "Self-declaration affidavit",
+            "Continuous residence proof in Delhi (utility bill, rent agreement)"
+          ],
+          "timeline": "21 working days",
+          "fee": "Free of cost",
+          "tips": [
+            "For OBC certificate, two attestations from MP/MLA/Gazetted Officer are required",
+            "Proof of continuous residence in Delhi since 1993 may be needed for OBC",
+            "All documents can be self-attested",
+            "Photograph is captured via webcam at the time of verification — no need to carry prints"
+          ]
+        },
+        "West Bengal": {
+          "official_url": "https://edistrict.wb.gov.in",
+          "seva_kendra_url": "https://banglarserkar.wb.gov.in",
+          "steps": [
+            "Visit edistrict.wb.gov.in and register with mobile + email",
+            "Select SC/ST/OBC Certificate service",
+            "Fill application form with caste and residence details",
+            "Upload required documents",
+            "Submit application",
+            "BDO (Block Development Officer) or SDO office verifies",
+            "Certificate issued and available for download"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Voter ID",
+            "Ration Card",
+            "Father's caste certificate (blood relative from paternal side)",
+            "Residence proof",
+            "Passport-size photograph"
+          ],
+          "timeline": "30–45 working days",
+          "fee": "Free of cost",
+          "tips": [
+            "Duare Sarkar camps are held periodically in West Bengal for instant certificates — check schedule",
+            "BDO office is the main verification authority",
+            "No documents need to be uploaded for online application — physical copies shown at BDO office",
+            "Scanned photograph must be uploaded during online application"
+          ]
+        },
+        "Bihar": {
+          "official_url": "https://serviceonline.bihar.gov.in",
+          "seva_kendra_url": "https://serviceonline.bihar.gov.in",
+          "steps": [
+            "Visit serviceonline.bihar.gov.in and register/log in",
+            "Select Jati Praman Patra (Social Welfare Department)",
+            "Fill the application form",
+            "Upload all documents",
+            "Submit and note the Application ID",
+            "Circle Officer verifies the application",
+            "SDO (Sub-Divisional Officer) issues the certificate",
+            "Collect from CSC centre or download from portal"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Father's caste certificate",
+            "Residence proof",
+            "Affidavit on stamp paper"
+          ],
+          "timeline": "21 working days (guaranteed under RTPS Act)",
+          "fee": "₹10 (government fee)",
+          "tips": [
+            "Under Bihar's RTPS (Right to Public Services) Act, certificate is guaranteed within 21 days",
+            "File an RTI complaint if delayed beyond 21 days",
+            "CSC centres available at every panchayat for application help"
+          ]
+        },
+        "Madhya Pradesh": {
+          "official_url": "https://mpedistrict.gov.in",
+          "seva_kendra_url": "https://mpedistrict.gov.in",
+          "steps": [
+            "Visit mpedistrict.gov.in and register with Samagra ID or Aadhaar",
+            "Select Jati Praman Patra under Revenue Department",
+            "Use your Samagra ID for auto-fill of personal details",
+            "Fill remaining details manually and upload documents",
+            "Submit application",
+            "Patwari conducts local verification",
+            "Tehsildar issues the certificate"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Samagra ID (mandatory for all MP government services)",
+            "Ration Card",
+            "Father's caste certificate",
+            "Residence proof"
+          ],
+          "timeline": "15–21 working days",
+          "fee": "Free of cost",
+          "tips": [
+            "Get your Samagra ID first at samagra.gov.in if not yet registered — it is mandatory",
+            "Samagra ID auto-fills most details and speeds up the application",
+            "Certificate is valid for lifetime once issued"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Income Certificate",
+      "category": "Revenue / Financial",
+      "aliases": ["income certificate", "aay praman patra", "income proof", "annual income certificate"],
+      "states": {
+        "Punjab": {
+          "official_url": "https://edistrict.punjabgovt.gov.in",
+          "seva_kendra_url": "https://sewakendar.punjab.gov.in",
+          "steps": [
+            "Visit edistrict.punjabgovt.gov.in and log in",
+            "Navigate to Revenue Department → Income Certificate",
+            "Fill accurate annual family income from all sources",
+            "Upload salary slips (if employed) or self-declaration affidavit (if self-employed)",
+            "Submit application",
+            "Patwari verifies income at local level",
+            "Tehsildar approves and issues certificate",
+            "Download from portal"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Latest salary slip or Form 16 (for salaried employees)",
+            "Notarised self-declaration affidavit (for self-employed/farmers)",
+            "Bank passbook front page",
+            "Passport-size photograph"
+          ],
+          "timeline": "7–15 working days",
+          "fee": "Free of cost",
+          "tips": [
+            "Declare income accurately — mismatch with bank records leads to rejection",
+            "Self-employed applicants must get affidavit notarised",
+            "Certificate is valid for 1 year only — renew annually",
+            "Required for EWS certificate, scholarships, and government scheme eligibility"
+          ]
+        },
+        "Uttar Pradesh": {
+          "official_url": "https://edistrict.up.gov.in",
+          "seva_kendra_url": "https://jansuvidha.up.gov.in",
+          "steps": [
+            "Log in at edistrict.up.gov.in",
+            "Select Aay Praman Patra under Revenue Department",
+            "Fill income details and list all family members with their income",
+            "Upload income proof documents",
+            "Submit and pay fee online",
+            "Lekhpal verifies — may visit your home",
+            "SDM issues the certificate"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Self-declaration of income (affidavit on ₹10 stamp paper)",
+            "Passport-size photo",
+            "Bank passbook (latest 3 months)"
+          ],
+          "timeline": "15–20 working days",
+          "fee": "₹10 (government fee)",
+          "tips": [
+            "Certificate is valid for only 6 months in UP — plan accordingly",
+            "Required for all UP scholarship applications",
+            "Lekhpal may visit your home for physical income verification"
+          ]
+        },
+        "Maharashtra": {
+          "official_url": "https://aaplesarkar.mahaonline.gov.in",
+          "seva_kendra_url": "https://aaplesarkar.mahaonline.gov.in",
+          "steps": [
+            "Visit aaplesarkar.mahaonline.gov.in and log in",
+            "Select Income Certificate under Revenue Department",
+            "Declare annual income from all sources (salary, business, agriculture, rent)",
+            "Upload supporting documents",
+            "Pay ₹35 fee and submit",
+            "Tahsildar verifies and issues certificate"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Salary certificate from employer (Form 16 for salaried)",
+            "IT Returns (if filed)",
+            "Notarised self-declaration affidavit (for self-employed)"
+          ],
+          "timeline": "15–21 working days",
+          "fee": "₹35 (government fee paid online at aaplesarkar)",
+          "tips": [
+            "Income from all sources must be declared — including agricultural income (stated separately)",
+            "Certificate is valid for 1 year",
+            "Used for scholarships, EWS certificate, and ration card upgrades"
+          ]
+        },
+        "Tamil Nadu": {
+          "official_url": "https://tnedistrict.tn.gov.in",
+          "seva_kendra_url": "https://tnedistrict.tn.gov.in",
+          "steps": [
+            "Visit tnedistrict.tn.gov.in",
+            "Select Income Certificate under Revenue Department",
+            "Fill income and family details",
+            "Upload documents and submit",
+            "Village Administrative Officer (VAO) verifies",
+            "Tahsildar issues certificate",
+            "Download from portal or collect from e-Sevai centre"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Income proof or notarised self-declaration affidavit",
+            "Passport-size photo"
+          ],
+          "timeline": "7–10 working days (same-day possible at e-Sevai centres)",
+          "fee": "₹20 (government fee)",
+          "tips": [
+            "Tamil Nadu has one of the fastest income certificate processes in India",
+            "Can be obtained on the same day at e-Sevai centres for urgent needs",
+            "Required for all state scholarship schemes"
+          ]
+        },
+        "Delhi": {
+          "official_url": "https://revenue.delhi.gov.in",
+          "seva_kendra_url": "https://edistrict.delhigovt.nic.in",
+          "steps": [
+            "Visit edistrict.delhigovt.nic.in and log in",
+            "Select Income Certificate under Revenue Department",
+            "Fill family income details from all sources",
+            "Upload all required documents",
+            "Submit application",
+            "SDM/Tehsildar office verifies — may call for in-person verification",
+            "Certificate issued",
+            "Download from portal or collect at district office"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Residence proof (Voter ID, utility bill)",
+            "Salary slip or self-declaration affidavit",
+            "Supporting documents for expenditure proof (if required)",
+            "All documents to be self-attested + attested by a Gazetted Officer"
+          ],
+          "timeline": "21 working days",
+          "fee": "Free of cost",
+          "tips": [
+            "All documents must be attested by a Gazetted Officer — this is mandatory in Delhi",
+            "Photograph is captured via webcam at the time of verification",
+            "Aadhaar name must match the application form exactly"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Domicile Certificate",
+      "category": "Revenue / Identity",
+      "aliases": ["domicile certificate", "residence certificate", "mool niwas", "niwas praman patra", "nativity certificate"],
+      "states": {
+        "Punjab": {
+          "official_url": "https://edistrict.punjabgovt.gov.in",
+          "seva_kendra_url": "https://sewakendar.punjab.gov.in",
+          "steps": [
+            "Visit edistrict.punjabgovt.gov.in and log in",
+            "Navigate to Revenue Department → Residence Certificate",
+            "Fill residential details including duration of stay in Punjab",
+            "Upload proof of residence for at least 3 years",
+            "Submit application",
+            "Patwari conducts local residence verification",
+            "Tehsildar reviews and issues certificate",
+            "Download from portal"
+          ],
+          "documents": [
+            "Aadhaar Card (must show Punjab address)",
+            "Ration Card or Voter ID (Punjab address)",
+            "Utility bills (electricity/water/telephone) showing Punjab address for last 3 years",
+            "Birth certificate (if born in Punjab — strongest proof)",
+            "Passport-size photograph"
+          ],
+          "timeline": "7–15 working days",
+          "fee": "Free of cost",
+          "tips": [
+            "Must prove minimum 3 years continuous residence in Punjab",
+            "Utility bills are the most commonly accepted residence proof",
+            "Required for state quota seats in colleges and for government jobs reserved for Punjab residents"
+          ]
+        },
+        "Uttar Pradesh": {
+          "official_url": "https://edistrict.up.gov.in",
+          "seva_kendra_url": "https://jansuvidha.up.gov.in",
+          "steps": [
+            "Visit edistrict.up.gov.in and log in",
+            "Select Niwas Praman Patra under Revenue Department",
+            "Fill residential history (must show 15+ years in UP)",
+            "Upload residence documents",
+            "Submit and pay fee",
+            "Lekhpal verifies at village level",
+            "SDM issues certificate"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card (UP address)",
+            "Voter ID",
+            "School certificate showing UP address",
+            "Residential affidavit on stamp paper"
+          ],
+          "timeline": "15–21 working days",
+          "fee": "₹10 (government fee)",
+          "tips": [
+            "15 years of residence in UP is required for a domicile certificate",
+            "Birth in UP is the strongest and easiest proof",
+            "School records spanning many years are very effective"
+          ]
+        },
+        "Maharashtra": {
+          "official_url": "https://aaplesarkar.mahaonline.gov.in",
+          "seva_kendra_url": "https://aaplesarkar.mahaonline.gov.in",
+          "steps": [
+            "Visit aaplesarkar.mahaonline.gov.in and log in",
+            "Select Domicile Certificate",
+            "Fill 15 years continuous residence details with dates",
+            "Upload all supporting documents",
+            "Pay ₹35 fee and submit",
+            "Tahsildar verifies and issues certificate"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "School Leaving Certificate (shows Maharashtra address over years — strongest proof)",
+            "Ration Card",
+            "Birth certificate",
+            "Notarised affidavit declaring 15 years of continuous residence"
+          ],
+          "timeline": "15–30 working days",
+          "fee": "₹35 (government fee paid at aaplesarkar)",
+          "tips": [
+            "15 years of continuous residence is mandatory",
+            "School Leaving Certificate is the most accepted proof in Maharashtra courts and offices",
+            "Certificate required for Maharashtra state quota in colleges (FYJC, engineering, medical)"
+          ]
+        },
+        "Tamil Nadu": {
+          "official_url": "https://tnedistrict.tn.gov.in",
+          "seva_kendra_url": "https://tnedistrict.tn.gov.in",
+          "steps": [
+            "Visit tnedistrict.tn.gov.in",
+            "Select Nativity Certificate under Revenue Department",
+            "Fill nativity (birth/long-term residence) details",
+            "Upload required documents",
+            "VAO verifies locally",
+            "Tahsildar issues Nativity Certificate",
+            "Download from portal or collect at e-Sevai centre"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Birth certificate (strongest proof)",
+            "School records showing Tamil Nadu address"
+          ],
+          "timeline": "7–10 working days",
+          "fee": "₹20 (government fee)",
+          "tips": [
+            "Tamil Nadu calls this a 'Nativity Certificate' — same legal purpose as domicile",
+            "Birth in Tamil Nadu is the strongest and fastest accepted proof",
+            "Certificate valid for lifetime once issued"
+          ]
+        },
+        "Rajasthan": {
+          "official_url": "https://emitra.rajasthan.gov.in",
+          "seva_kendra_url": "https://emitra.rajasthan.gov.in",
+          "steps": [
+            "Visit emitra.rajasthan.gov.in or nearest eMitra kiosk",
+            "Apply for Mool Niwas Praman Patra",
+            "Fill residential and personal details",
+            "Upload required documents",
+            "Pay fee at eMitra kiosk or online",
+            "SDM office verifies and issues certificate"
+          ],
+          "documents": [
+            "Aadhaar Card (Rajasthan address)",
+            "Voter ID",
+            "Ration Card",
+            "Birth certificate",
+            "School certificate showing Rajasthan address (very strong proof)"
+          ],
+          "timeline": "15–21 working days",
+          "fee": "₹40 (eMitra service charge included)",
+          "tips": [
+            "School certificate with Rajasthan address spanning multiple years is the strongest proof",
+            "eMitra kiosk operator assists with form filling",
+            "Track status via SMS on registered mobile number"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Driving Licence",
+      "category": "Transport",
+      "aliases": ["driving licence", "dl", "learner licence", "permanent driving licence", "driving license"],
+      "states": {
+        "All States (Sarathi Portal)": {
+          "official_url": "https://sarathi.parivahan.gov.in",
+          "seva_kendra_url": "https://sarathi.parivahan.gov.in",
+          "steps": [
+            "Visit sarathi.parivahan.gov.in and select your state",
+            "Click 'Apply for Learner Licence' and fill the application form",
+            "Upload Aadhaar (address + identity proof), age proof, and passport-size photograph",
+            "Pay Learner Licence fee (₹200) online",
+            "Book a slot for the Learner Licence computer-based test at your local RTO",
+            "Appear at RTO and pass the online LL test (traffic signs and rules)",
+            "Wait mandatory 30 days after LL issuance before applying for Permanent DL",
+            "Apply for Permanent Driving Licence on Sarathi and book a driving test slot",
+            "Appear at RTO on your test date with originals — examiner conducts on-ground driving test",
+            "DL dispatched by Speed Post to your registered address within 7 days of passing"
+          ],
+          "documents": [
+            "Aadhaar Card (serves as both identity and address proof)",
+            "Age proof: 10th Board Marksheet or Birth Certificate (must show you are 18+)",
+            "Passport-size photographs (4 copies — carry extras on test day)",
+            "Medical certificate Form 1 (self-declaration for private/LMV vehicles — downloaded from Sarathi)",
+            "Form 1A (medical certificate from a registered doctor — required for commercial/transport vehicles)"
+          ],
+          "timeline": "30–45 days total (minimum 30-day gap between LL and DL is mandatory by law)",
+          "fee": "Learner Licence: ₹200 | Permanent DL (2-wheeler): ~₹700 total | Permanent DL (4-wheeler/LMV): ~₹1,000 total | (Fees set by Ministry of Road Transport; may vary slightly by state)",
+          "tips": [
+            "The 30-day gap between Learner Licence and Permanent DL is compulsory by law — cannot be waived",
+            "Mock test papers are available on sarathi.parivahan.gov.in — practise before the LL test",
+            "Online slot booking saves several hours of waiting at the RTO",
+            "Carry original documents on test day; photocopies are NOT accepted",
+            "DL is available on DigiLocker — valid for traffic police and all official purposes",
+            "For LMV (car) + Motorcycle together, apply for both categories in one application to save fees"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Ration Card",
+      "category": "Food & Civil Supplies",
+      "aliases": ["ration card", "food card", "bpl card", "apl card", "antyodaya card", "nfsa card"],
+      "states": {
+        "Punjab": {
+          "official_url": "https://epos.punjab.gov.in",
+          "seva_kendra_url": "https://sewakendar.punjab.gov.in",
+          "steps": [
+            "Visit the nearest Seva Kendra or epos.punjab.gov.in",
+            "Fill the new ration card application form (list all family members)",
+            "Submit Aadhaar of every family member (mandatory linkage)",
+            "Upload residence proof and income proof (for BPL/Antyodaya)",
+            "Submit application — note the acknowledgement number",
+            "Area Inspector visits home for physical verification",
+            "Ration card issued within 30 days after successful verification",
+            "Collect physical card or link digitally to nearest fair price shop"
+          ],
+          "documents": [
+            "Aadhaar Card of every family member (mandatory — card will not be issued without it)",
+            "Proof of residence (Voter ID, utility bill)",
+            "Passport-size photos of all members",
+            "Income certificate (for BPL category — income below ₹15,000/month)",
+            "Surrender certificate from old state (if migrated from another state)"
+          ],
+          "timeline": "30–45 days",
+          "fee": "Free of cost",
+          "tips": [
+            "Aadhaar of every single family member must be linked — this is mandatory under NFSA",
+            "Inspector's home visit is a mandatory step — someone must be present at home",
+            "BPL category requires income proof below ₹15,000/month",
+            "If migrating from another state, surrender the old ration card first and get a surrender certificate"
+          ]
+        },
+        "Uttar Pradesh": {
+          "official_url": "https://fcs.up.gov.in",
+          "seva_kendra_url": "https://jansuvidha.up.gov.in",
+          "steps": [
+            "Visit fcs.up.gov.in and click 'Apply for New Ration Card'",
+            "Fill all family member details (head of family, spouse, children)",
+            "Upload Aadhaar of all members",
+            "Select category: APL, BPL, or Antyodaya (destitute families)",
+            "Submit application and note application number",
+            "Area Supply Inspector verifies",
+            "Ration card issued and linked to NFSA database"
+          ],
+          "documents": [
+            "Aadhaar of all family members",
+            "Residence proof",
+            "Income proof (for BPL or Antyodaya)",
+            "Passport-size photos",
+            "Surrender certificate (if migrating from another state)"
+          ],
+          "timeline": "30–45 days",
+          "fee": "Free of cost",
+          "tips": [
+            "UP has 3 ration card categories: APL (Above Poverty Line), BPL (Below Poverty Line), and Antyodaya (for destitute families)",
+            "Antyodaya cardholders get 35kg of grain per month at subsidised prices",
+            "Always surrender the old ration card before applying in a new state to avoid duplication"
+          ]
+        },
+        "Tamil Nadu": {
+          "official_url": "https://www.tnpds.gov.in",
+          "seva_kendra_url": "https://www.tnpds.gov.in",
+          "steps": [
+            "Visit tnpds.gov.in",
+            "Apply for Smart Ration Card online",
+            "Fill all family member details",
+            "Upload Aadhaar of all members",
+            "Taluk Supply Office verifies the application",
+            "Smart Ration Card issued with biometric-enabled access"
+          ],
+          "documents": [
+            "Aadhaar of all family members",
+            "Address proof",
+            "Income certificate (for priority/BPL category)",
+            "Passport-size photos"
+          ],
+          "timeline": "30 days",
+          "fee": "Free of cost",
+          "tips": [
+            "Tamil Nadu uses a Smart Ration Card with biometric authentication at fair price shops",
+            "Application is fully digital — no in-person visit required initially",
+            "Track application status on tnpds.gov.in"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Passport",
+      "category": "National ID / Travel",
+      "aliases": ["passport", "travel document", "international travel", "passport renewal", "tatkal passport"],
+      "states": {
+        "All States (Passport Seva Portal)": {
+          "official_url": "https://passportindia.gov.in",
+          "seva_kendra_url": "https://passportindia.gov.in",
+          "steps": [
+            "Register at passportindia.gov.in (use a valid email ID — all communications come here)",
+            "Log in and click 'Apply for Fresh Passport / Re-issue'",
+            "Fill the online application form carefully (name must match Aadhaar exactly)",
+            "Select Normal or Tatkal scheme",
+            "Pay fee online and book an appointment at the nearest Passport Seva Kendra (PSK)",
+            "Visit PSK on your appointment date with all original documents",
+            "Biometric data (photo + fingerprints) is captured at the PSK",
+            "Police verification is automatically initiated after PSK visit",
+            "Passport dispatched by Speed Post after police verification is cleared",
+            "Track status at passportindia.gov.in using your file reference number"
+          ],
+          "documents": [
+            "Aadhaar Card (identity + address proof — Aadhaar address must match application address)",
+            "Birth certificate OR 10th Board Marksheet (date of birth proof)",
+            "Passport-size photographs with white background (4 copies)",
+            "Old passport (for re-issue/renewal)",
+            "For Tatkal: Annexure F signed by a Gazetted Officer (mandatory)"
+          ],
+          "timeline": "Normal: 30–45 days | Tatkal: 7–14 days (1–3 working days at PSK; police verification takes remaining time)",
+          "fee": "Normal (36-page, adult): ₹1,500 | Normal (60-page, adult): ₹2,000 | Tatkal (36-page, adult): ₹3,500 (₹1,500 + ₹2,000 Tatkal surcharge) | Tatkal (60-page, adult): ₹4,500 | Minor (below 18, 36-page): ₹1,000 | 10% discount for applicants below age 8 and above age 60",
+          "tips": [
+            "Police verification is the biggest delay factor — ensure your Aadhaar address exactly matches the application address",
+            "Arrive at the PSK at least 30 minutes before your appointment time",
+            "PSK Ludhiana and PSK Jalandhar serve Punjab residents",
+            "Post Office Passport Seva Kendras (PoPSKs) are available in smaller cities",
+            "Children's passports are valid for only 5 years — adult passports are valid for 10 years",
+            "Tatkal requires Annexure F (attested by Gazetted Officer) — arrange this in advance"
+          ]
+        }
+      }
+    },
+    {
+      "name": "PAN Card",
+      "category": "Tax / Financial",
+      "aliases": ["pan card", "permanent account number", "income tax pan", "pan"],
+      "states": {
+        "All States (Central — Income Tax Dept)": {
+          "official_url": "https://www.incometax.gov.in",
+          "seva_kendra_url": "https://tin.tin.nsdl.com",
+          "steps": [
+            "For instant free e-PAN: Visit incometax.gov.in → 'Instant e-PAN'",
+            "Enter your Aadhaar number",
+            "Verify OTP sent to your Aadhaar-linked mobile number",
+            "e-PAN allotted instantly and sent to your registered email",
+            "For physical PAN card: Visit tin.tin.nsdl.com or utiitsl.com",
+            "Fill Form 49A online with personal details",
+            "Upload passport-size photo and signature scan",
+            "Pay ₹107 fee (₹1,017 for delivery outside India)",
+            "Physical PAN card delivered to address within 15 working days"
+          ],
+          "documents": [
+            "Aadhaar Card (mandatory for both e-PAN and physical PAN)",
+            "Aadhaar-linked and active mobile number (for OTP)",
+            "Passport-size photograph (for physical PAN card only)",
+            "Signature scan (for physical PAN card only)"
+          ],
+          "timeline": "e-PAN: Instant | Physical PAN card: 15 working days",
+          "fee": "e-PAN: Free of cost | Physical PAN card: ₹107 (₹1,017 for delivery outside India)",
+          "tips": [
+            "e-PAN is completely free and issued instantly via Aadhaar OTP — it is fully valid everywhere",
+            "Physical PAN is only needed if you specifically want the plastic card",
+            "Link your PAN with Aadhaar at incometax.gov.in — mandatory to keep PAN active",
+            "PAN is valid for lifetime — no renewal required",
+            "Having two PANs is illegal — surrender the duplicate if you have one"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Aadhaar Card",
+      "category": "National ID",
+      "aliases": ["aadhaar", "aadhar", "uid", "aadhaar enrollment", "aadhaar update"],
+      "states": {
+        "All States (UIDAI)": {
+          "official_url": "https://uidai.gov.in",
+          "seva_kendra_url": "https://appointments.uidai.gov.in",
+          "steps": [
+            "For new Aadhaar: Find nearest Aadhaar Enrolment Centre at appointments.uidai.gov.in",
+            "Book an appointment online",
+            "Visit the enrolment centre with your documents",
+            "Biometric data is captured: fingerprints, iris scan, and photograph",
+            "Enrolment ID (EID) slip given immediately — keep this safe",
+            "Aadhaar number generated and physical card delivered by post within 90 days",
+            "Download e-Aadhaar instantly from myaadhaar.uidai.gov.in using your EID",
+            "For address update: Visit myaadhaar.uidai.gov.in → Update Aadhaar (online, ₹50 fee)"
+          ],
+          "documents": [
+            "Any one valid identity proof: Voter ID, Passport, Ration Card with photo, or driving licence",
+            "Any one address proof (same documents acceptable)",
+            "Date of Birth proof for DOB to be printed on Aadhaar: Birth Certificate or 10th Marksheet",
+            "No documents required for children below 5 — only parent's Aadhaar needed"
+          ],
+          "timeline": "90 days for physical card | e-Aadhaar downloadable instantly after enrolment",
+          "fee": "Free for first-time enrolment | Address/demographic update: ₹50 online | Biometric update: Free",
+          "tips": [
+            "e-Aadhaar (PDF) is fully valid — carries the same legal weight as the physical card",
+            "Use Masked Aadhaar (hides first 8 digits) for privacy when sharing with private entities",
+            "UIDAI helpline: 1947 (toll-free) for any issues",
+            "Biometric update (fingerprints + iris) is mandatory every 10 years for children enrolled before age 5",
+            "Link Aadhaar with mobile number and bank account for all government services"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Voter ID Card",
+      "category": "Electoral / Identity",
+      "aliases": ["voter id", "election card", "epic card", "voter registration", "voter identity card"],
+      "states": {
+        "All States (Election Commission of India)": {
+          "official_url": "https://voterportal.eci.gov.in",
+          "seva_kendra_url": "https://voterportal.eci.gov.in",
+          "steps": [
+            "Visit voterportal.eci.gov.in",
+            "Click 'New Voter Registration — Form 6'",
+            "Fill in your name, date of birth, address, and personal details",
+            "Upload photograph and supporting documents",
+            "Submit application — note the reference ID",
+            "BLO (Booth Level Officer) verifies your details at your address",
+            "Name added to the electoral roll of your constituency",
+            "Download e-EPIC (digital Voter ID) immediately after approval or wait for physical card by post"
+          ],
+          "documents": [
+            "Aadhaar Card (identity + address)",
+            "Age proof showing you are 18+ as of January 1 of the election year (10th Marksheet or Birth Certificate)",
+            "Address proof matching your constituency",
+            "Passport-size photograph"
+          ],
+          "timeline": "30–60 days for physical card | e-EPIC downloadable immediately after approval",
+          "fee": "Free of cost",
+          "tips": [
+            "You must be 18 years or older as of January 1 of the year of registration",
+            "Use Form 8 (on voterportal.eci.gov.in) for address correction, name correction, or corrections to existing entry",
+            "e-EPIC (digital Voter ID PDF) can be downloaded and used immediately — fully valid",
+            "Check if your name is already on the voter list at voterportal.eci.gov.in before applying for a new card",
+            "Register before election announcement to be eligible for the current election"
+          ]
+        }
+      }
+    },
+    {
+      "name": "EWS Certificate",
+      "category": "Revenue / Welfare",
+      "aliases": ["ews certificate", "economically weaker section", "ews reservation", "general poor certificate"],
+      "states": {
+        "Punjab": {
+          "official_url": "https://edistrict.punjabgovt.gov.in",
+          "seva_kendra_url": "https://sewakendar.punjab.gov.in",
+          "steps": [
+            "Visit edistrict.punjabgovt.gov.in and log in",
+            "Navigate to Revenue Department → EWS Certificate",
+            "Fill income details (annual family income must be below ₹8 lakh)",
+            "Fill property details (must not exceed prescribed limits — see documents)",
+            "Upload Income Certificate (current year, issued by Tehsildar)",
+            "Submit application",
+            "Tehsildar verifies income and property details",
+            "Certificate issued if all conditions are met"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Income Certificate for current year showing income below ₹8 lakh",
+            "Property documents (to confirm no agricultural land above 5 acres, no plot above 1,000 sq.ft.)",
+            "Ration Card",
+            "Self-declaration affidavit"
+          ],
+          "timeline": "15–21 working days",
+          "fee": "Free of cost",
+          "tips": [
+            "EWS certificate is only for General category (Open category) applicants — SC/ST/OBC are not eligible",
+            "Annual family income must be below ₹8 lakh from all sources",
+            "Agricultural land must be less than 5 acres; residential plot less than 1,000 sq.ft.; residential flat less than 100 sq.yards",
+            "Certificate is valid for 1 year only — must be renewed every year",
+            "Gives 10% reservation in government jobs and educational admissions (under Central Government norms)"
+          ]
+        },
+        "Uttar Pradesh": {
+          "official_url": "https://edistrict.up.gov.in",
+          "seva_kendra_url": "https://jansuvidha.up.gov.in",
+          "steps": [
+            "Visit edistrict.up.gov.in and log in",
+            "Select EWS Certificate under Revenue Department",
+            "Fill annual income and asset details",
+            "Upload required documents",
+            "SDM verifies income and property conditions",
+            "Certificate issued"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Income Certificate (current year, below ₹8 lakh)",
+            "Property documents",
+            "Self-declaration affidavit",
+            "Ration Card"
+          ],
+          "timeline": "15–21 working days",
+          "fee": "₹10 (government fee)",
+          "tips": [
+            "General category only",
+            "Valid for 1 year — renew before the start of each academic or recruitment cycle",
+            "Income limit is ₹8 lakh annual family income"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Birth Certificate",
+      "category": "Civil Registration",
+      "aliases": ["birth certificate", "janam praman patra", "date of birth proof", "birth proof"],
+      "states": {
+        "All States (CRS Portal)": {
+          "official_url": "https://crsorgi.gov.in",
+          "seva_kendra_url": "State-specific Municipal Corporation / Panchayat",
+          "steps": [
+            "For hospital births: Hospital registers the birth automatically with the local Municipal Corporation/Panchayat within 21 days — parents receive the certificate from the hospital counter or local body",
+            "For home births or if hospital did not register: Visit your Municipal Corporation (urban) or Gram Panchayat (rural) within 21 days",
+            "Fill the birth registration form with both parents' details",
+            "Submit parents' Aadhaar, marriage certificate, and hospital/delivery proof",
+            "Pay fee (free if within 21 days; late fee applies after that)",
+            "Certificate issued by the local registrar",
+            "Download digitally from crsorgi.gov.in (if state is integrated) or collect physical copy from the local body"
+          ],
+          "documents": [
+            "Hospital discharge summary or delivery proof (for institutional births)",
+            "Declaration from head of household or midwife (for home births)",
+            "Both parents' Aadhaar Cards",
+            "Parents' marriage certificate",
+            "Affidavit (for late registration beyond 1 year)",
+            "Magistrate order (for late registration beyond 5 years)"
+          ],
+          "timeline": "1–7 days if registered within 21 days | 30–60 days for late registration",
+          "fee": "Free within 21 days of birth | ₹5–₹50 late fee after 21 days (varies by state and local body)",
+          "tips": [
+            "Register within 21 days — this avoids all complications and is legally required",
+            "In most hospital births, the hospital registers automatically — ask the hospital admin desk",
+            "Late registration beyond 1 year requires an executive magistrate order — complex process",
+            "Digital birth certificate from crsorgi.gov.in is valid everywhere including passport applications",
+            "Keep the original safe — it is a lifetime document needed for passport, school, Aadhaar, and more"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Marriage Certificate",
+      "category": "Civil Registration",
+      "aliases": ["marriage certificate", "vivah praman patra", "marriage registration", "wedding certificate"],
+      "states": {
+        "Punjab": {
+          "official_url": "https://edistrict.punjabgovt.gov.in",
+          "seva_kendra_url": "https://sewakendar.punjab.gov.in",
+          "steps": [
+            "Register marriage within 90 days of the wedding date",
+            "Visit edistrict.punjabgovt.gov.in → Marriage Registration",
+            "Fill bride and groom details (name, age, address, religion)",
+            "Upload all required documents",
+            "Book an appointment at the Sub-Registrar office",
+            "Visit Sub-Registrar office with both parties and two witnesses (all must be physically present)",
+            "Both bride and groom sign the register in front of the Sub-Registrar",
+            "Certificate issued on the same day or within 7 days"
+          ],
+          "documents": [
+            "Aadhaar Card of bride and groom",
+            "Age proof of both (must be 21+ for groom, 18+ for bride)",
+            "Passport-size photographs of bride and groom together (wedding photo)",
+            "Wedding invitation card",
+            "Two witnesses with their Aadhaar Cards (must be physically present)",
+            "Priest's certificate (for Hindu marriages under Hindu Marriage Act)"
+          ],
+          "timeline": "Same day to 7 days after Sub-Registrar appointment",
+          "fee": "₹150 (government fee at Sub-Registrar office)",
+          "tips": [
+            "Both parties and both witnesses must be physically present at the Sub-Registrar — no exceptions",
+            "Required for: passport application, name change, joint bank account, visa, and property transfer",
+            "Can register under Hindu Marriage Act 1955 or Special Marriage Act 1954 (for inter-religion marriages)",
+            "Register within 90 days of marriage to avoid complications"
+          ]
+        },
+        "Uttar Pradesh": {
+          "official_url": "https://igrsup.gov.in",
+          "seva_kendra_url": "https://igrsup.gov.in",
+          "steps": [
+            "Visit igrsup.gov.in and apply for marriage registration online",
+            "Fill bride and groom details",
+            "Upload all required documents",
+            "Book an appointment at the Sub-Registrar office",
+            "Visit with both parties and witnesses",
+            "Certificate issued same day at Sub-Registrar office"
+          ],
+          "documents": [
+            "Aadhaar of both parties",
+            "Age proof of both",
+            "Address proof",
+            "Wedding photographs",
+            "Two witnesses with Aadhaar"
+          ],
+          "timeline": "Same day at Sub-Registrar office",
+          "fee": "₹100 (government fee at Sub-Registrar)",
+          "tips": [
+            "UP has fully online marriage registration — entire process is digital except the final signing",
+            "Certificate issued same day at the Sub-Registrar office",
+            "Both parties must be present on appointment day"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GST Registration",
+      "category": "Business / Tax",
+      "aliases": ["gst registration", "gstin", "goods and services tax", "gst number", "business gst"],
+      "states": {
+        "All States (GST Portal)": {
+          "official_url": "https://gst.gov.in",
+          "seva_kendra_url": "https://gst.gov.in",
+          "steps": [
+            "Visit gst.gov.in → Register → Taxpayers (Normal)",
+            "Fill Part A: PAN, mobile number, and email ID",
+            "Verify OTP on both mobile and email",
+            "Receive Temporary Reference Number (TRN) — valid for 15 days",
+            "Use TRN to fill Part B: business details, nature of activity, turnover",
+            "Upload all required documents",
+            "Submit application using DSC (Digital Signature) or EVC (Electronic Verification Code)",
+            "GST officer may raise queries within 3 working days — respond promptly",
+            "GSTIN (15-digit GST number) issued within 7 working days of successful submission"
+          ],
+          "documents": [
+            "PAN Card of business or proprietor",
+            "Aadhaar Card of proprietor/authorised signatory",
+            "Business address proof: latest electricity bill or registered rent agreement",
+            "Bank account: cancelled cheque or bank statement (showing account number and IFSC)",
+            "Passport-size photo of proprietor/partners/directors",
+            "Certificate of Incorporation (for companies and LLPs)",
+            "Partnership deed (for partnership firms)"
+          ],
+          "timeline": "7 working days (if all documents are correct and no queries raised)",
+          "fee": "Free of cost",
+          "tips": [
+            "GST registration is mandatory if annual turnover exceeds ₹20 lakh (₹10 lakh for North-Eastern states)",
+            "GSTIN is a 15-digit number: first 2 digits = state code, next 10 = PAN, then category digits",
+            "After registration, file GSTR-1 (outward supplies) and GSTR-3B (summary return) monthly or quarterly",
+            "Composition Scheme is available for businesses with turnover below ₹1.5 crore — lower compliance",
+            "GST helpline: 1800-103-4786 (toll-free)"
+          ]
+        }
+      }
+    },
+    {
+      "name": "MSME / Udyam Registration",
+      "category": "Business",
+      "aliases": ["msme registration", "udyam registration", "small business registration", "udyog aadhaar", "msme certificate"],
+      "states": {
+        "All States (Udyam Portal)": {
+          "official_url": "https://udyamregistration.gov.in",
+          "seva_kendra_url": "https://udyamregistration.gov.in",
+          "steps": [
+            "Visit udyamregistration.gov.in",
+            "Click 'For New Entrepreneurs who are not Registered as MSME'",
+            "Enter Aadhaar number of the proprietor, partner, or director",
+            "Verify with OTP sent to Aadhaar-linked mobile",
+            "PAN Card details are automatically fetched from the Income Tax database",
+            "Fill business details: name, type, activity (manufacturing/services), investment, turnover",
+            "Submit application",
+            "Udyam Registration Certificate generated instantly with a permanent Udyam Number"
+          ],
+          "documents": [
+            "Aadhaar Card of proprietor/director (mandatory; linked mobile for OTP)",
+            "PAN Card",
+            "Business bank account details (account number + IFSC)",
+            "GSTIN (optional but recommended if registered)"
+          ],
+          "timeline": "Instant — certificate generated immediately after form submission",
+          "fee": "Completely free of cost",
+          "tips": [
+            "Udyam Registration is fully free and instant — beware of websites charging fees for this",
+            "Gives access to priority sector bank lending and collateral-free loans under CGTMSE",
+            "Enables eligibility for government tenders reserved for MSMEs",
+            "Access to credit-linked capital subsidy and other central/state MSME schemes",
+            "Update your Udyam registration annually with actual turnover and investment figures",
+            "Existing Udyog Aadhaar holders should migrate to Udyam — old UAM certificates expired after 31 March 2021"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Disability Certificate (UDID)",
+      "category": "Social Welfare",
+      "aliases": ["disability certificate", "divyang certificate", "pwd certificate", "handicap certificate", "udid card"],
+      "states": {
+        "All States": {
+          "official_url": "https://swavlambancard.gov.in",
+          "seva_kendra_url": "Nearest Government District Hospital",
+          "steps": [
+            "Visit your nearest Government District Hospital (civil hospital) with your medical documents",
+            "Apply for a Medical Board assessment — the hospital will schedule a date",
+            "Appear before the Medical Board (panel of government doctors) on the appointed date",
+            "Medical Board assesses the disability type and percentage",
+            "If disability is 40% or above, a Disability Certificate is issued by the Chief Medical Officer",
+            "Apply for a UDID (Unique Disability ID) card at swavlambancard.gov.in using your Disability Certificate",
+            "Upload the disability certificate, Aadhaar, and photograph",
+            "UDID card with a unique number issued — used as the standard disability ID across India"
+          ],
+          "documents": [
+            "Aadhaar Card",
+            "Medical records showing the nature and extent of disability (hospital reports, specialist letters)",
+            "Passport-size photograph",
+            "Birth certificate (for children)"
+          ],
+          "timeline": "30–60 days (Medical Board schedule-dependent)",
+          "fee": "Free of cost",
+          "tips": [
+            "Minimum 40% disability is required for a certificate to be issued",
+            "Assessment must be done by a government hospital Medical Board — private hospital assessments are NOT accepted",
+            "UDID card is the national standard — accepted for railway concession, education reservation, and government job quota",
+            "10% reservation in government jobs and higher education for persons with 40%+ disability under RPWD Act 2016",
+            "District Social Welfare Officer can assist with the application process"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Property Mutation",
+      "category": "Revenue / Land Records",
+      "aliases": ["property mutation", "intkal", "dakhil kharij", "land mutation", "jamabandi mutation"],
+      "states": {
+        "Punjab": {
+          "official_url": "https://jamabandi.punjab.gov.in",
+          "seva_kendra_url": "https://sewakendar.punjab.gov.in",
+          "steps": [
+            "Visit jamabandi.punjab.gov.in",
+            "Click on 'Mutation' and file a mutation application online",
+            "Upload the registered Sale Deed or Gift Deed or Inheritance documents",
+            "Pay stamp duty and registration charges (if not already done at the time of sale deed registration)",
+            "Submit application — Patwari receives the request",
+            "Patwari inspects the property physically and verifies documents",
+            "Naib Tehsildar approves the mutation entry",
+            "Entry updated in Jamabandi (land records) — reflects new ownership",
+            "Download updated Fard (land record extract) from jamabandi.punjab.gov.in"
+          ],
+          "documents": [
+            "Registered Sale Deed or Gift Deed or Will / inheritance proof",
+            "Aadhaar Card of the new owner",
+            "Previous Jamabandi Fard (old land record)",
+            "No Objection Certificate (NOC) from co-owners (if applicable)",
+            "Death certificate (if property inherited)"
+          ],
+          "timeline": "30–45 days",
+          "fee": "₹200–₹500 (government mutation fee — depends on property value and type); stamp duty already paid at registration",
+          "tips": [
+            "Mutation is legally mandatory after every property transfer — without it, property tax records still show the old owner",
+            "Fard (land record extract) can be downloaded free of charge from jamabandi.punjab.gov.in",
+            "Patwari's physical visit to the property is a standard part of the process — ensure someone is available",
+            "Without mutation, you cannot take a bank loan against the property",
+            "Always check the Jamabandi Fard before buying any land in Punjab — it shows the true legal owner"
+          ]
+        },
+        "Uttar Pradesh": {
+          "official_url": "https://upbhulekh.gov.in",
+          "seva_kendra_url": "https://jansuvidha.up.gov.in",
+          "steps": [
+            "Visit upbhulekh.gov.in and apply for Dakhil Kharij (Mutation)",
+            "Upload sale deed and all supporting documents",
+            "Lekhpal conducts a physical property verification",
+            "SDM approves the mutation",
+            "Land records (Khatauni) updated with new owner's name"
+          ],
+          "documents": [
+            "Registered Sale Deed",
+            "Aadhaar Card of buyer",
+            "Old Khatauni (land record extract)",
+            "Affidavit on stamp paper"
+          ],
+          "timeline": "30–60 days",
+          "fee": "₹200 (government fee)",
+          "tips": [
+            "Called 'Dakhil Kharij' in Uttar Pradesh",
+            "Lekhpal's physical property visit is mandatory",
+            "Check existing land records for free at upbhulekh.gov.in before buying"
+          ]
+        }
+      }
+    }
+  ]
+}
